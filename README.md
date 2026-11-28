@@ -21,7 +21,7 @@ Any player who sends this event is dropped right away and banned in the `httpgua
 
 ## الشرح
 
-سكربت لحماية سيرفرات FiveM من الهكرات اللي ترسل الحدث `__cfx_internal:httpResponse` عشان تعلّق السيرفر أو تطيّحه.
+سكربت لحماية سيرفرات FiveM من الهكرز اللي ترسل الحدث `__cfx_internal:httpResponse` عشان تعلّق السيرفر أو تطيّحه.
 
 ### وش اللي يصير
 
